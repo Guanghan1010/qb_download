@@ -8,10 +8,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Pull qB Image
-        run: docker pull linuxserver/qbittorrent:4.3.9
+        run: docker pull linuxserver/qbittorrent:version-v4.3.9.2
 
       - name: Save Image to Tar
-        run: docker save -o qb_439.tar linuxserver/qbittorrent:4.3.9
+        run: docker save -o qb_439.tar linuxserver/qbittorrent:version-v4.3.9.2
 
       - name: Upload Artifact
         uses: actions/upload-artifact@v4
